@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash screen theme — shown during cold start before MainActivity renders -->
+    <style name="Theme.RedQueen.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_animated_icon</item>
+        <item name="windowSplashScreenAnimationDuration">300</item>
+        <item name="postSplashScreenTheme">@style/Theme.RedQueen</item>
+    </style>
+
+    <!-- Base Red Queen dark theme -->
+    <style name="Theme.RedQueen" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="colorPrimary">@color/red</item>
+        <item name="colorPrimaryVariant">@color/red_dim</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/red_bright</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+
+    <!-- Settings theme -->
+    <style name="Theme.RedQueen.Settings" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:colorBackground">@color/bg2</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="colorPrimary">@color/red</item>
+        <item name="colorAccent">@color/red_bright</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_dim</item>
+    </style>
+</resources>

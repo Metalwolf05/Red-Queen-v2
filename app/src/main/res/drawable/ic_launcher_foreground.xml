@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Umbrella hexagon outer -->
+    <path
+        android:name="outerHex"
+        android:fillColor="#CC0000"
+        android:pathData="M54,8 L96,32 L96,76 L54,100 L12,76 L12,32 Z"
+        android:strokeWidth="0" />
+    <!-- Inner hex -->
+    <path
+        android:name="innerHex"
+        android:fillColor="#0A0000"
+        android:pathData="M54,18 L88,36 L88,72 L54,90 L20,72 L20,36 Z" />
+    <!-- RQ text styled as paths -->
+    <path
+        android:name="rLetter"
+        android:fillColor="#FF1111"
+        android:pathData="M38,42 L38,66 L46,66 L46,42 Z M44,42 L44,64 L40,64 L40,42 Z" />
+    <!-- Q letter approximation -->
+    <path
+        android:name="qLetter"
+        android:fillColor="#FF1111"
+        android:pathData="M70,40 L70,70 L78,70 L78,40 Z" />
+</vector>

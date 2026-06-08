@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="red">#CC0000</color>
+    <color name="red_bright">#FF1111</color>
+    <color name="red_dim">#660000</color>
+    <color name="red_glow">#4DCC0000</color>
+    <color name="bg">#FF050505</color>
+    <color name="bg2">#FF0A0A0A</color>
+    <color name="bg3">#FF0F0F0F</color>
+    <color name="panel">#FF0D0D0D</color>
+    <color name="border">#FF1A0000</color>
+    <color name="border2">#FF330000</color>
+    <color name="text_primary">#FFCCCCCC</color>
+    <color name="text_dim">#FF666666</color>
+    <color name="text_red">#FFFF4444</color>
+    <color name="green">#FF00FF41</color>
+    <color name="amber">#FFFFAA00</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

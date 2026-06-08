@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_launcher_foreground">
+    <target
+        android:name="outerHex"
+        android:animation="@animator/splash_pulse_outer" />
+    <target
+        android:name="innerHex"
+        android:animation="@animator/splash_pulse_inner" />
+    <target
+        android:name="rLetter"
+        android:animation="@animator/splash_pulse_rq" />
+    <target
+        android:name="qLetter"
+        android:animation="@animator/splash_pulse_rq" />
+</animated-vector>

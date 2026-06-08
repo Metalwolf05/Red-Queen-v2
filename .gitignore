@@ -1,0 +1,22 @@
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.aab_
+
+# Android Studio / Gradle
+.idea/
+.gradle/
+build/
+app/build/
+local.properties
+
+# Signing credentials — NEVER COMMIT
+keystore.properties
+*.keystore
+*.jks
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

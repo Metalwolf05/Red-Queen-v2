@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <!-- Outer red hexagon -->
+    <path
+        android:fillColor="#CC0000"
+        android:pathData="M144,20 L260,88 L260,224 L144,292 L28,224 L28,88 Z" />
+    <!-- Inner dark hexagon -->
+    <path
+        android:fillColor="#0A0000"
+        android:pathData="M144,48 L232,96 L232,216 L144,264 L56,216 L56,96 Z" />
+    <!-- R letter -->
+    <path
+        android:fillColor="#FF1111"
+        android:pathData="M100,110 L100,178 L120,178 L120,110 Z M112,110 L112,174 L106,174 L106,110 Z" />
+    <!-- Q circle approximation -->
+    <path
+        android:fillColor="#FF1111"
+        android:pathData="M184,100 L184,188 L208,188 L208,100 Z" />
+    <!-- Red Queen AI Hub text below icon — "RED QUEEN" -->
+    <path
+        android:fillColor="#CC0000"
+        android:pathData="M90,210 L90,260 L96,260 L98,230 L106,258 L112,258 L120,230 L122,260 L128,260 L128,210 L122,210 L114,240 L106,212 L98,212 L90,240 L90,210 Z" />
+</vector>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Red Queen AI Hub</string>
+    <string name="settings_title">Hive Settings</string>
+    <string name="server_ip_label">Hermes Server IP</string>
+    <string name="server_port_label">Hermes Server Port</string>
+    <string name="save_settings">Save Configuration</string>
+    <string name="test_connection">Test Connection</string>
+    <string name="connecting">Connecting…</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="error_network">Network unavailable</string>
+    <string name="error_server">Server unreachable</string>
+    <string name="tg_bot_token_label">Telegram Bot Token</string>
+    <string name="tg_chat_id_label">Telegram Chat ID</string>
+    <string name="bridge_monitor_channel_name">Hermes Bridge Monitor</string>
+    <string name="bridge_monitor_channel_desc">Persistent notification showing Red Queen bridge connection status</string>
+</resources>
