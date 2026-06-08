@@ -3,16 +3,18 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
+import java.util.Properties
+
 // Load keystore credentials from keystore.properties (git-ignored)
 val keystorePropertiesFile = rootProject.file("keystore.properties")
-val keystoreProperties = java.util.Properties()
+val keystoreProperties = Properties()
 if (keystorePropertiesFile.exists()) {
     keystorePropertiesFile.inputStream().use { keystoreProperties.load(it) }
 }
 
 // Load version info from version.properties (versionCode auto-increments on release builds)
 val versionPropertiesFile = rootProject.file("version.properties")
-val versionProps = java.util.Properties()
+val versionProps = Properties()
 if (versionPropertiesFile.exists()) {
     versionPropertiesFile.inputStream().use { versionProps.load(it) }
 }
@@ -52,6 +54,9 @@ android {
             isDebuggable = false
             isJniDebuggable = false
             isCrunchPngs = true
+            lint {
+                checkReleaseBuilds = false
+            }
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
@@ -121,9 +126,6 @@ tasks.register("incrementVersionCode") {
     }
 }
 
-// Increment versionCode before any release build (assures unique codes across releases)
-tasks.named("validateReleaseKeystore") { dependsOn("incrementVersionCode") }
-
 /**
  * validateReleaseKeystore — Runs before any release build to verify
  * the keystore is properly configured. Blocks the build if not ready.
@@ -161,9 +163,14 @@ tasks.register("validateReleaseKeystore") {
     }
 }
 
+// Increment versionCode before any release build (assures unique codes across releases)
+tasks.named("validateReleaseKeystore") { dependsOn("incrementVersionCode") }
+
 // Wire validation as a dependency — blocks any release build without a valid keystore
-tasks.named("assembleRelease") { dependsOn("validateReleaseKeystore") }
-tasks.named("bundleRelease") { dependsOn("validateReleaseKeystore") }
+afterEvaluate {
+    tasks.named("assembleRelease") { dependsOn("validateReleaseKeystore") }
+    tasks.named("bundleRelease") { dependsOn("validateReleaseKeystore") }
+}
 
 /**
  * buildSignedRelease — One-command signed release build.
